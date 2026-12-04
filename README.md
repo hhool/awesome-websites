@@ -530,6 +530,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://shutuptrackers.com](https://shutuptrackers.com/) : ShutUpTrackers is a socially motivated website that provides information for protecting your data security and privacy.
 * [https://www.submarinecablemap.com](https://www.submarinecablemap.com/) : The Submarine Cable Map is a free and regularly updated resource from TeleGeography about the map of submarine cables around the world.
 * [http://savethesounds.info](http://savethesounds.info/) : The Museum of Endangered Sounds. Click a thumbnail to take a listen down memory lane.
+* [https://soundbuttons.cc](https://soundbuttons.cc/) : 150,000+ instant sound buttons — meme, game, movie and effect sounds play with one click. No signup, free MP3 downloads, build your own soundboards. :free:
 * [https://sadservers.com](https://sadservers.com/) : Troubleshoot and Make Sad Servers Happy! Like LeetCode for Linux. Practice for your next SRE/DevOps interview. Train and prove your debugging skills. Get a full remote Linux server with a problem and fix it!
 * [https://sunflight.org](https://sunflight.org/) : SunFlight is an app that shows you the path of the sun for your flight. You may use this app to help plan where to sit on their flight, based on the location of the sun. 🌞
 * [https://share-text.org/](https://share-text.org/): #1 Share Text Online With Link and QR Code, Create, Paste, Edit, and share text online live quickly with secure links and QR codes. Free, no Login and anonymous sharing.
